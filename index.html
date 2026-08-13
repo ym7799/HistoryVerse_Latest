@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="HistoryVerse ialah platform pembelajaran interaktif Sejarah KSSR Tahun 6."
+  >
+
+  <title>HistoryVerse | Sejarah KSSR Tahun 6</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="page-loader" id="page-loader"><div class="loader-orbit"><i class="fa-solid fa-earth-asia"></i></div><span>Memuatkan HistoryVerse...</span></div>
+<canvas id="history-particles" aria-hidden="true"></canvas>
+<div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- Navigasi desktop -->
+  <aside class="sidebar">
+
+    <a href="index.html" class="brand">
+      <div class="brand-icon"><img src="assets/branding/historyverse-logo.png" alt="Logo HistoryVerse"></div>
+
+      <div class="brand-text">
+        <strong>HistoryVerse</strong>
+        <span>Transformasi Pendidikan MADANI</span>
+      </div>
+    </a>
+
+    <nav class="desktop-menu" aria-label="Navigasi utama"><a href="index.html" class="menu-item active"><i class="fa-solid fa-house"></i><span>Utama</span></a>
+<a href="pages/belajar.html" class="menu-item"><i class="fa-solid fa-book-open"></i><span>Belajar</span></a>
+<a href="pages/bahan-pembelajaran.html" class="menu-item"><i class="fa-solid fa-folder-open"></i><span>Nota Pembelajaran</span></a>
+<a href="pages/peta-minda.html" class="menu-item"><i class="fa-solid fa-diagram-project"></i><span>Peta Minda</span></a>
+<a href="pages/garis-masa.html" class="menu-item"><i class="fa-solid fa-timeline"></i><span>Garis Masa</span></a>
+<a href="pages/lagu-pembelajaran.html" class="menu-item"><i class="fa-solid fa-music"></i><span>Lagu Pembelajaran</span></a>
+<a href="pages/komik-pembelajaran.html" class="menu-item"><i class="fa-solid fa-book-open"></i><span>Komik Pembelajaran</span></a>
+<a href="pages/peta-interaktif.html" class="menu-item"><i class="fa-solid fa-map-location-dot"></i><span>Peta Interaktif</span></a>
+<a href="pages/permainan-gamifikasi.html" class="menu-item"><i class="fa-solid fa-gamepad"></i><span>Permainan Gamifikasi</span></a>
+<a href="pages/muzium.html" class="menu-item"><i class="fa-solid fa-landmark-dome"></i><span>Muzium Digital</span></a>
+<a href="pages/historyverse-ai.html" class="menu-item"><i class="fa-solid fa-robot"></i><span>HistoryVerse AI</span></a>
+<a href="pages/penilaian.html" class="menu-item"><i class="fa-solid fa-clipboard-check"></i><span>Penilaian</span></a>
+<a href="pages/refleksi.html" class="menu-item"><i class="fa-solid fa-pen-to-square"></i><span>Refleksi</span></a>
+<a href="pages/kemajuan.html" class="menu-item"><i class="fa-solid fa-chart-line"></i><span>Kemajuan</span></a>
+<a href="pages/inovasi.html" class="menu-item"><i class="fa-solid fa-flask-vial"></i><span>Inovasi MADANI</span></a>
+<a href="pages/guru.html" class="menu-item"><i class="fa-solid fa-chalkboard-user"></i><span>Ruang Guru</span></a></nav>
+
+    <div class="sidebar-footer">
+      <i class="fa-solid fa-compass"></i>
+
+      <div>
+        <strong>Teroka Masa</strong>
+        <span>Fahami sejarah mengikut rentak sendiri.</span>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- Kandungan utama -->
+  <main class="main-content">
+
+    <header class="topbar">
+
+      <button
+        type="button"
+        class="mobile-menu-button"
+        id="mobile-menu-button"
+        aria-label="Buka menu"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div>
+        <p>Ekosistem Penyelidikan dan Inovasi</p>
+        <h1>Selamat datang ke HistoryVerse</h1>
+      </div>
+
+      <div class="topbar-actions">
+
+        <button
+          type="button"
+          class="icon-button"
+          aria-label="Cari kandungan"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <div class="student-profile">
+          <div class="profile-icon"><img src="assets/branding/h-verso.png" alt="Avatar H-Verso"></div>
+
+          <div>
+            <strong>Murid Tahun 6</strong>
+            <span>Pengembara Sejarah</span>
+          </div>
+        </div>
+
+      </div>
+
+    </header>
+
+    <section class="hero">
+
+      <div class="hero-content">
+
+        <span class="hero-label">
+          <i class="fa-solid fa-star"></i>
+          Sejarah KSSR Tahun 6
+        </span>
+
+        <p class="hero-eyebrow">HISTORYVERSE</p>
+
+        <h2>
+          Teroka masa.
+          <span>Fahami sejarah.</span>
+        </h2>
+
+        <p class="hero-description">
+          Transformasikan pembelajaran Sejarah melalui penyelidikan, inkuiri,
+          gamifikasi, pembelajaran kendiri dan penerapan nilai MADANI untuk
+          menghadapi cabaran masa hadapan.
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="pages/belajar.html" class="primary-button">
+            Mula Belajar
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="pages/interaktif.html" class="secondary-button">
+            <i class="fa-solid fa-play"></i>
+            Jelajah Aktiviti
+          </a>
+
+        </div>
+
+      </div>
+
+      <article class="featured-module">
+
+        <div class="module-header">
+          <span>MODUL PEMBELAJARAN</span>
+          <span>TAHUN 6</span>
+        </div>
+
+        <div class="module-visual">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+
+        <div class="module-content">
+
+          <span class="module-tag">MODUL PERINTIS</span>
+
+          <h3>Pembentukan Malaysia</h3>
+
+          <p>
+            Terokai idea, sebab, langkah, tokoh, negeri dan cabaran
+            pembentukan Malaysia dari tahun 1961 hingga 1963.
+          </p>
+
+          <div class="progress-information">
+            <span>Kemajuan</span>
+            <strong id="progress-text">0%</strong>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+
+          <a href="pages/belajar.html" class="module-button">
+            Buka Modul
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+        </div>
+
+      </article>
+
+    </section>
+
+    <section class="content-section">
+
+      <div class="section-heading">
+        <div>
+          <p>AKSES PANTAS</p>
+          <h2>Jelajah HistoryVerse</h2>
+        </div>
+      </div>
+
+      <div class="feature-grid">
+
+        <a href="pages/bahan-pembelajaran.html" class="feature-card">
+          <div class="feature-icon blue">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+
+          <div>
+            <h3>Nota Pembelajaran</h3>
+            <p>Pilih penerangan ringkas atau terperinci.</p>
+          </div>
+
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="pages/garis-masa.html" class="feature-card">
+          <div class="feature-icon gold">
+            <i class="fa-solid fa-timeline"></i>
+          </div>
+
+          <div>
+            <h3>Garis Masa</h3>
+            <p>Fahami kronologi sejarah secara visual.</p>
+          </div>
+
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="pages/peta-interaktif.html" class="feature-card">
+          <div class="feature-icon red">
+            <i class="fa-solid fa-map"></i>
+          </div>
+
+          <div>
+            <h3>Peta Interaktif</h3>
+            <p>Terokai negeri dan wilayah berkaitan.</p>
+          </div>
+
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="pages/muzium.html" class="feature-card">
+          <div class="feature-icon blue">
+            <i class="fa-solid fa-landmark-dome"></i>
+          </div>
+
+          <div>
+            <h3>Muzium Digital</h3>
+            <p>Kenali tokoh, artifak dan sumber sejarah.</p>
+          </div>
+
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="pages/interaktif.html" class="feature-card">
+          <div class="feature-icon gold">
+            <i class="fa-solid fa-gamepad"></i>
+          </div>
+
+          <div>
+            <h3>Zon Gamifikasi</h3>
+            <p>Kukuhkan pemahaman melalui permainan.</p>
+          </div>
+
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="pages/lagu-pembelajaran.html" class="feature-card">
+          <div class="feature-icon red"><i class="fa-solid fa-music"></i></div>
+          <div><h3>Lagu Pembelajaran</h3><p>Dengar dua lagu didik hibur tentang Pembentukan Malaysia.</p></div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="pages/komik-pembelajaran.html" class="feature-card">
+          <div class="feature-icon purple"><i class="fa-solid fa-book-open"></i></div>
+          <div><h3>Komik Pembelajaran</h3><p>Baca buku digital atau tonton video komik sejarah.</p></div>
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="pages/historyverse-ai.html" class="feature-card">
+          <div class="feature-icon gold">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+
+          <div>
+            <h3>HistoryVerse AI</h3>
+            <p>Tanya H-Verso untuk petunjuk dan bimbingan pembelajaran.</p>
+          </div>
+
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="pages/penilaian.html" class="feature-card">
+          <div class="feature-icon red">
+            <i class="fa-solid fa-list-check"></i>
+          </div>
+
+          <div>
+            <h3>Penilaian</h3>
+            <p>Jawab soalan dan terima maklum balas.</p>
+          </div>
+
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+      </div>
+
+    </section>
+
+    <section class="learning-section">
+
+      <div class="section-heading">
+        <div>
+          <p>PEMBELAJARAN FLEKSIBEL</p>
+          <h2>Pilih cara anda belajar</h2>
+        </div>
+      </div>
+
+      <div class="learning-grid">
+
+        <article class="learning-card">
+          <i class="fa-solid fa-book"></i>
+          <h3>Baca</h3>
+          <p>
+            Pelajari fakta melalui nota yang tersusun, ringkas dan
+            terperinci.
+          </p>
+        </article>
+
+        <article class="learning-card">
+          <i class="fa-solid fa-headphones"></i>
+          <h3>Dengar</h3>
+          <p>
+            Gunakan audio penerangan untuk belajar mengikut rentak sendiri.
+          </p>
+        </article>
+
+        <article class="learning-card">
+          <i class="fa-solid fa-eye"></i>
+          <h3>Lihat</h3>
+          <p>
+            Fahami sejarah melalui gambar, video, peta dan animasi.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <section class="madani-theme-section reveal-on-scroll" aria-labelledby="madani-theme-title">
+      <div class="theme-kicker"><i class="fa-solid fa-seedling"></i> TEMA PROJEK INOVASI</div>
+      <div class="theme-layout">
+        <div class="theme-copy">
+          <h2 id="madani-theme-title">Penyelidikan dan Inovasi: <span>Transformasi Pendidikan MADANI</span></h2>
+          <p>HistoryVerse menghubungkan penyelidikan sejarah, teknologi digital dan pembelajaran aktif untuk memenuhi nilai serta cabaran masa hadapan.</p>
+          <blockquote>“Menyelidik Masa Lalu, Menginovasi Pembelajaran, Membina Masa Hadapan.”</blockquote>
+          <a href="pages/inovasi.html" class="primary-button">Lihat Penjajaran Tema <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="transformation-flow">
+          <div class="flow-node"><i class="fa-solid fa-magnifying-glass-chart"></i><span>Penyelidikan</span></div>
+          <i class="fa-solid fa-arrow-right flow-arrow"></i>
+          <div class="flow-node"><i class="fa-solid fa-lightbulb"></i><span>Inovasi</span></div>
+          <i class="fa-solid fa-arrow-right flow-arrow"></i>
+          <div class="flow-node"><i class="fa-solid fa-graduation-cap"></i><span>Transformasi</span></div>
+          <i class="fa-solid fa-arrow-right flow-arrow"></i>
+          <div class="flow-node"><i class="fa-solid fa-seedling"></i><span>Masa Hadapan</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="madani-values-section reveal-on-scroll" aria-labelledby="madani-values-title">
+      <div class="section-heading">
+        <div><span>ENAM NILAI TERAS</span><h2 id="madani-values-title">Nilai MADANI dalam HistoryVerse</h2></div>
+        <p>Klik kad untuk melihat penerapan setiap nilai.</p>
+      </div>
+      <div class="madani-values-grid">
+        <button class="madani-value-card" data-value="Kemampanan" data-description="Bahan digital boleh digunakan semula, dikemas kini dan mengurangkan kebergantungan kepada bahan bercetak."><i class="fa-solid fa-leaf"></i><strong>Kemampanan</strong><span>Pembelajaran lestari</span></button>
+        <button class="madani-value-card" data-value="Kesejahteraan" data-description="Antara muka mesra murid, pembelajaran fleksibel dan maklum balas yang tidak menghukum."><i class="fa-solid fa-heart-pulse"></i><strong>Kesejahteraan</strong><span>Belajar dengan selamat</span></button>
+        <button class="madani-value-card" data-value="Daya Cipta" data-description="Aktiviti inkuiri, peta minda, penyelesaian masalah dan gamifikasi merangsang kreativiti murid."><i class="fa-solid fa-lightbulb"></i><strong>Daya Cipta</strong><span>Idea baharu</span></button>
+        <button class="madani-value-card" data-value="Hormat" data-description="Murid menghargai tokoh, wilayah, budaya dan pandangan masyarakat dalam pembentukan negara."><i class="fa-solid fa-handshake"></i><strong>Hormat</strong><span>Menghargai kepelbagaian</span></button>
+        <button class="madani-value-card" data-value="Keyakinan" data-description="Aktiviti berperingkat, petunjuk dan ganjaran membantu murid berani mencuba serta menyampaikan idea."><i class="fa-solid fa-star"></i><strong>Keyakinan</strong><span>Berani meneroka</span></button>
+        <button class="madani-value-card" data-value="Ihsan" data-description="Mod pembelajaran pelbagai tahap mengambil kira perbezaan kebolehan dan keperluan setiap murid."><i class="fa-solid fa-hands-holding-child"></i><strong>Ihsan</strong><span>Pembelajaran inklusif</span></button>
+      </div>
+      <div class="madani-value-detail" id="madani-value-detail" hidden>
+        <div class="detail-icon"><i class="fa-solid fa-seedling"></i></div>
+        <div><strong id="madani-value-title">Nilai MADANI</strong><p id="madani-value-description"></p></div>
+      </div>
+    </section>
+
+    <section class="challenge-card">
+
+      <div class="challenge-icon">
+        <i class="fa-solid fa-trophy"></i>
+      </div>
+
+      <div>
+        <span>CABARAN PILIHAN</span>
+        <h2>Timeline Master: Pembentukan Malaysia</h2>
+        <p>
+          Susun peristiwa dari tahun 1961 hingga 1963 mengikut urutan tepat.
+        </p>
+      </div>
+
+      <a href="pages/interaktif.html">
+        Cuba Sekarang
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </section>
+
+    <footer>
+      <p>
+        HistoryVerse — Ekosistem Penyelidikan dan Inovasi Sejarah KSSR
+        Tahun 6
+      </p>
+
+      <span>Penyelidikan • Inovasi • Pendidikan MADANI</span>
+    </footer>
+
+  
+
+
+<section class="quick-access reveal-on-scroll"><div class="section-heading"><div><span>EKOSISTEM LENGKAP</span><h2>Pilih Pengalaman Pembelajaran</h2></div><p>Setiap elemen kini mempunyai menu khas.</p></div><div class="quick-access-grid expanded">
+<a href="pages/bahan-pembelajaran.html" class="quick-tile tilt-card"><i class="fa-solid fa-folder-open"></i><strong>Pusat Pembelajaran</strong><span>Buku • Slaid • Latihan</span></a>
+<a href="pages/peta-minda.html" class="quick-tile tilt-card"><i class="fa-solid fa-diagram-project"></i><strong>Peta Minda</strong><span>6 peta interaktif</span></a>
+<a href="pages/lagu-pembelajaran.html" class="quick-tile tilt-card"><i class="fa-solid fa-music"></i><strong>Lagu Pembelajaran</strong><span>2 lagu didik hibur</span></a>
+<a href="pages/peta-interaktif.html" class="quick-tile tilt-card"><i class="fa-solid fa-map-location-dot"></i><strong>Peta Interaktif</strong><span>Teroka wilayah</span></a>
+<a href="pages/permainan-gamifikasi.html" class="quick-tile tilt-card"><i class="fa-solid fa-gamepad"></i><strong>Permainan Gamifikasi</strong><span>12 permainan sahaja</span></a>
+<a href="pages/historyverse-ai.html" class="quick-tile tilt-card"><i class="fa-solid fa-robot"></i><strong>HistoryVerse AI</strong><span>Pembantu pembelajaran</span></a>
+</div></section>
+</main>
+
+  <!-- Navigasi telefon -->
+  <nav class="mobile-navigation" aria-label="Navigasi mudah alih">
+
+    <a href="index.html" class="mobile-nav-item active">
+      <i class="fa-solid fa-house"></i>
+      <span>Utama</span>
+    </a>
+
+    <a href="pages/belajar.html" class="mobile-nav-item">
+      <i class="fa-solid fa-book-open"></i>
+      <span>Belajar</span>
+    </a>
+
+    <a href="pages/interaktif.html" class="mobile-nav-item">
+      <i class="fa-solid fa-gamepad"></i>
+      <span>Interaktif</span>
+    </a>
+
+    <a href="pages/kemajuan.html" class="mobile-nav-item">
+      <i class="fa-solid fa-chart-line"></i>
+      <span>Kemajuan</span>
+    </a>
+
+    <a href="pages/guru.html" class="mobile-nav-item">
+      <i class="fa-solid fa-chalkboard-user"></i>
+      <span>Guru</span>
+    </a>
+
+  </nav>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

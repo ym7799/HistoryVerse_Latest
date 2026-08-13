@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Modul pembelajaran Pembentukan Malaysia dalam HistoryVerse."
+  >
+
+  <title>Belajar | HistoryVerse</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+<div class="page-loader" id="page-loader"><div class="loader-orbit"><i class="fa-solid fa-earth-asia"></i></div><span>Memuatkan HistoryVerse...</span></div>
+<canvas id="history-particles" aria-hidden="true"></canvas>
+<div class="cursor-glow" id="cursor-glow"></div>
+
+  <aside class="sidebar">
+
+    <a href="../index.html" class="brand">
+      <div class="brand-icon"><img src="../assets/branding/historyverse-logo.png" alt="Logo HistoryVerse"></div>
+
+      <div class="brand-text">
+        <strong>HistoryVerse</strong>
+        <span>Transformasi Pendidikan MADANI</span>
+      </div>
+    </a>
+
+    <nav class="desktop-menu" aria-label="Navigasi utama"><a href="../index.html" class="menu-item"><i class="fa-solid fa-house"></i><span>Utama</span></a>
+<a href="../pages/belajar.html" class="menu-item active"><i class="fa-solid fa-book-open"></i><span>Belajar</span></a>
+<a href="../pages/bahan-pembelajaran.html" class="menu-item"><i class="fa-solid fa-folder-open"></i><span>Nota Pembelajaran</span></a>
+<a href="../pages/peta-minda.html" class="menu-item"><i class="fa-solid fa-diagram-project"></i><span>Peta Minda</span></a>
+<a href="../pages/garis-masa.html" class="menu-item"><i class="fa-solid fa-timeline"></i><span>Garis Masa</span></a>
+<a href="../pages/lagu-pembelajaran.html" class="menu-item"><i class="fa-solid fa-music"></i><span>Lagu Pembelajaran</span></a>
+<a href="../pages/komik-pembelajaran.html" class="menu-item"><i class="fa-solid fa-book-open"></i><span>Komik Pembelajaran</span></a>
+<a href="../pages/peta-interaktif.html" class="menu-item"><i class="fa-solid fa-map-location-dot"></i><span>Peta Interaktif</span></a>
+<a href="../pages/permainan-gamifikasi.html" class="menu-item"><i class="fa-solid fa-gamepad"></i><span>Permainan Gamifikasi</span></a>
+<a href="../pages/muzium.html" class="menu-item"><i class="fa-solid fa-landmark-dome"></i><span>Muzium Digital</span></a>
+<a href="../pages/historyverse-ai.html" class="menu-item"><i class="fa-solid fa-robot"></i><span>HistoryVerse AI</span></a>
+<a href="../pages/penilaian.html" class="menu-item"><i class="fa-solid fa-clipboard-check"></i><span>Penilaian</span></a>
+<a href="../pages/refleksi.html" class="menu-item"><i class="fa-solid fa-pen-to-square"></i><span>Refleksi</span></a>
+<a href="../pages/kemajuan.html" class="menu-item"><i class="fa-solid fa-chart-line"></i><span>Kemajuan</span></a>
+<a href="../pages/inovasi.html" class="menu-item"><i class="fa-solid fa-flask-vial"></i><span>Inovasi MADANI</span></a>
+<a href="../pages/guru.html" class="menu-item"><i class="fa-solid fa-chalkboard-user"></i><span>Ruang Guru</span></a></nav>
+
+    <div class="sidebar-footer">
+      <i class="fa-solid fa-compass"></i>
+
+      <div>
+        <strong>Teroka Masa</strong>
+        <span>Fahami sejarah mengikut rentak sendiri.</span>
+      </div>
+    </div>
+
+  </aside>
+
+  <main class="main-content learning-page">
+
+    <header class="topbar">
+
+      <div>
+        <p>Modul Pembelajaran</p>
+        <h1>Pembentukan Malaysia</h1>
+      </div>
+
+      <div class="topbar-actions">
+
+        <button
+          type="button"
+          class="icon-button"
+          aria-label="Cari kandungan"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <div class="student-profile">
+          <div class="profile-icon"><img src="../assets/branding/h-verso.png" alt="Avatar H-Verso"></div>
+
+          <div>
+            <strong>Murid Tahun 6</strong>
+            <span>Pengembara Sejarah</span>
+          </div>
+        </div>
+
+      </div>
+
+    </header>
+
+    <section class="topic-banner">
+
+      <div class="topic-banner-content">
+
+        <div class="topic-tags">
+          <span>
+            <i class="fa-solid fa-book"></i>
+            Tajuk 1
+          </span>
+
+          <span>
+            <i class="fa-regular fa-clock"></i>
+            45–60 minit
+          </span>
+
+          <span>
+            <i class="fa-solid fa-layer-group"></i>
+            6 Subtopik
+          </span>
+        </div>
+
+        <h2>Pembentukan Malaysia</h2>
+
+        <p>
+          Terokai idea, sebab, langkah, tokoh, negeri, cabaran serta nilai
+          yang berkaitan dengan pembentukan Malaysia secara sistematik,
+          terperinci dan interaktif.
+        </p>
+
+        <div class="topic-progress">
+
+          <div class="topic-progress-heading">
+            <span>Kemajuan keseluruhan</span>
+            <strong id="topic-progress-text">0%</strong>
+          </div>
+
+          <div class="progress-track">
+            <div
+              class="progress-fill"
+              id="topic-progress-fill"
+            ></div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="topic-banner-symbol">
+        <span>1963</span>
+        <i class="fa-solid fa-map-location-dot"></i>
+      </div>
+
+    </section>
+
+    <section class="objective-panel">
+
+      <div class="objective-icon">
+        <i class="fa-solid fa-bullseye"></i>
+      </div>
+
+      <div>
+        <p class="panel-label">OBJEKTIF PEMBELAJARAN</p>
+
+        <h2>Selepas menyelesaikan modul ini, murid dapat:</h2>
+
+        <ul>
+          <li>Menjelaskan idea dan sebab pembentukan Malaysia.</li>
+          <li>Menyusun langkah pembentukan Malaysia mengikut kronologi.</li>
+          <li>Mengenal pasti tokoh dan wilayah yang terlibat.</li>
+          <li>Menghuraikan cabaran pembentukan Malaysia.</li>
+          <li>Menilai kepentingan kerjasama dan permuafakatan.</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <section class="learning-preference">
+
+      <div class="section-heading">
+        <div>
+          <p>CARA PEMBELAJARAN</p>
+          <h2>Pilih tahap penerangan</h2>
+        </div>
+      </div>
+
+      <div class="learning-level-switch" role="group">
+
+        <button
+          type="button"
+          class="level-button active"
+          data-level="ringkas"
+        >
+          <i class="fa-solid fa-bolt"></i>
+
+          <span>
+            <strong>Ringkas</strong>
+            <small>Fakta utama dan mudah difahami</small>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="level-button"
+          data-level="terperinci"
+        >
+          <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+          <span>
+            <strong>Terperinci</strong>
+            <small>Huraian lengkap dan contoh sejarah</small>
+          </span>
+        </button>
+
+      </div>
+
+    </section>
+
+    <section class="lesson-path-section">
+
+      <div class="section-heading lesson-heading">
+        <div>
+          <p>LALUAN PEMBELAJARAN</p>
+          <h2>Jelajah enam subtopik</h2>
+        </div>
+
+        <span class="lesson-count">0 daripada 6 selesai</span>
+      </div>
+
+      <div class="lesson-path">
+
+        <article class="lesson-card" data-lesson="1">
+
+          <div class="lesson-number">01</div>
+
+          <div class="lesson-icon">
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+
+          <div class="lesson-information">
+
+            <div class="lesson-status">
+              <span>Subtopik 1</span>
+              <span class="status-badge available">Tersedia</span>
+            </div>
+
+            <h3>Idea Pembentukan Malaysia</h3>
+
+            <p class="lesson-summary ringkas-content">
+              Kenali cadangan pembentukan Malaysia yang dikemukakan oleh
+              Tunku Abdul Rahman pada 27 Mei 1961.
+            </p>
+
+            <p class="lesson-summary terperinci-content hidden">
+              Teliti latar belakang cadangan pembentukan Malaysia,
+              ucapan Tunku Abdul Rahman pada 27 Mei 1961 serta wilayah
+              yang dicadangkan untuk menyertai persekutuan baharu.
+            </p>
+
+            <div class="lesson-meta">
+              <span>
+                <i class="fa-regular fa-clock"></i>
+                7 minit
+              </span>
+
+              <span>
+                <i class="fa-solid fa-circle-play"></i>
+                Nota dan video
+              </span>
+            </div>
+
+          </div>
+
+          <a
+            href="pelajaran/idea-pembentukan.html"
+            class="lesson-button"
+          >
+            Mula
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+        </article>
+
+        <article class="lesson-card" data-lesson="2">
+
+          <div class="lesson-number">02</div>
+
+          <div class="lesson-icon">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+
+          <div class="lesson-information">
+
+            <div class="lesson-status">
+              <span>Subtopik 2</span>
+              <span class="status-badge available">Tersedia</span>
+            </div>
+
+            <h3>Sebab Pembentukan Malaysia</h3>
+
+            <p class="lesson-summary ringkas-content">
+              Fahami faktor keselamatan, kemerdekaan, penduduk dan
+              pembangunan ekonomi.
+            </p>
+
+            <p class="lesson-summary terperinci-content hidden">
+              Huraikan faktor keselamatan, usaha mempercepat kemerdekaan,
+              keseimbangan penduduk, kerjasama ekonomi dan penyatuan
+              wilayah yang mendorong pembentukan Malaysia.
+            </p>
+
+            <div class="lesson-meta">
+              <span>
+                <i class="fa-regular fa-clock"></i>
+                8 minit
+              </span>
+
+              <span>
+                <i class="fa-solid fa-diagram-project"></i>
+                Peta minda
+              </span>
+            </div>
+
+          </div>
+
+          <a
+  href="pelajaran/sebab-pembentukan.html"
+  class="lesson-button"
+>
+  Mula
+  <i class="fa-solid fa-arrow-right"></i>
+</a>
+
+        </article>
+
+        <article class="lesson-card" data-lesson="3">
+
+          <div class="lesson-number">03</div>
+
+          <div class="lesson-icon">
+            <i class="fa-solid fa-timeline"></i>
+          </div>
+
+          <div class="lesson-information">
+
+            <div class="lesson-status">
+              <span>Subtopik 3</span>
+              <span class="status-badge available">Tersedia</span>
+            </div>
+
+            <h3>Langkah Pembentukan Malaysia</h3>
+
+            <p class="lesson-summary ringkas-content">
+              Susun perjalanan pembentukan Malaysia dari tahun 1961
+              hingga 1963.
+            </p>
+
+            <p class="lesson-summary terperinci-content hidden">
+              Teliti cadangan pembentukan Malaysia, JPPM, Suruhanjaya
+              Cobbold, referendum Singapura, JAK, Perjanjian Malaysia
+              dan pemasyhuran Malaysia.
+            </p>
+
+            <div class="lesson-meta">
+              <span>
+                <i class="fa-regular fa-clock"></i>
+                10 minit
+              </span>
+
+              <span>
+                <i class="fa-solid fa-timeline"></i>
+                Garis masa
+              </span>
+            </div>
+
+          </div>
+
+          <a
+            href="pelajaran/langkah-pembentukan.html"
+            class="lesson-button"
+          >
+            Mula
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+        </article>
+
+        <article class="lesson-card" data-lesson="4">
+
+          <div class="lesson-number">04</div>
+
+          <div class="lesson-icon">
+            <i class="fa-solid fa-users"></i>
+          </div>
+
+          <div class="lesson-information">
+
+            <div class="lesson-status">
+              <span>Subtopik 4</span>
+              <span class="status-badge available">Tersedia</span>
+            </div>
+
+            <h3>Tokoh dan Wilayah Terlibat</h3>
+
+            <p class="lesson-summary ringkas-content">
+              Kenali tokoh penting serta wilayah yang terlibat dalam
+              pembentukan Malaysia.
+            </p>
+
+            <p class="lesson-summary terperinci-content hidden">
+              Teliti sumbangan tokoh dari Persekutuan Tanah Melayu,
+              Sabah, Sarawak dan Singapura serta kedudukan setiap wilayah
+              dalam proses pembentukan Malaysia.
+            </p>
+
+            <div class="lesson-meta">
+              <span>
+                <i class="fa-regular fa-clock"></i>
+                8 minit
+              </span>
+
+              <span>
+                <i class="fa-solid fa-map"></i>
+                Peta dan profil
+              </span>
+            </div>
+
+          </div>
+
+          <button
+            type="button"
+            class="lesson-button temporary-lesson"
+          >
+            Mula
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+        </article>
+
+        <article class="lesson-card" data-lesson="5">
+
+          <div class="lesson-number">05</div>
+
+          <div class="lesson-icon">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+
+          <div class="lesson-information">
+
+            <div class="lesson-status">
+              <span>Subtopik 5</span>
+              <span class="status-badge available">Tersedia</span>
+            </div>
+
+            <h3>Cabaran Pembentukan Malaysia</h3>
+
+            <p class="lesson-summary ringkas-content">
+              Fahami tentangan Indonesia, tuntutan Filipina dan cabaran
+              dalaman.
+            </p>
+
+            <p class="lesson-summary terperinci-content hidden">
+              Analisis Konfrontasi Indonesia, tuntutan Filipina terhadap
+              Sabah, tentangan politik serta usaha diplomasi yang
+              dilakukan untuk menangani cabaran tersebut.
+            </p>
+
+            <div class="lesson-meta">
+              <span>
+                <i class="fa-regular fa-clock"></i>
+                8 minit
+              </span>
+
+              <span>
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Fail cabaran
+              </span>
+            </div>
+
+          </div>
+
+          <button
+            type="button"
+            class="lesson-button temporary-lesson"
+          >
+            Mula
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+        </article>
+
+        <article class="lesson-card" data-lesson="6">
+
+          <div class="lesson-number">06</div>
+
+          <div class="lesson-icon">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+
+          <div class="lesson-information">
+
+            <div class="lesson-status">
+              <span>Subtopik 6</span>
+              <span class="status-badge available">Tersedia</span>
+            </div>
+
+            <h3>Nilai dan Pengajaran</h3>
+
+            <p class="lesson-summary ringkas-content">
+              Hayati nilai kerjasama, perpaduan, kebijaksanaan dan
+              permuafakatan.
+            </p>
+
+            <p class="lesson-summary terperinci-content hidden">
+              Hubungkan nilai kerjasama, toleransi, kebijaksanaan,
+              diplomasi dan perpaduan daripada sejarah pembentukan
+              Malaysia dengan kehidupan masa kini.
+            </p>
+
+            <div class="lesson-meta">
+              <span>
+                <i class="fa-regular fa-clock"></i>
+                5 minit
+              </span>
+
+              <span>
+                <i class="fa-solid fa-comments"></i>
+                Refleksi
+              </span>
+            </div>
+
+          </div>
+
+          <button
+            type="button"
+            class="lesson-button temporary-lesson"
+          >
+            Mula
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="module-assessment">
+
+      <div class="assessment-symbol">
+        <i class="fa-solid fa-medal"></i>
+      </div>
+
+      <div>
+        <span>PENILAIAN AKHIR</span>
+        <h2>Uji penguasaan Pembentukan Malaysia</h2>
+        <p>
+          Lengkapkan semua subtopik sebelum menjalani penilaian akhir.
+        </p>
+      </div>
+
+      <a href="penilaian.html">
+        Buka Penilaian
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </section>
+
+    <footer>
+      <p>
+        HistoryVerse — Platform Pembelajaran Interaktif Sejarah KSSR
+        Tahun 6
+      </p>
+
+      <span>Modul Pembentukan Malaysia</span>
+    </footer>
+
+  
+<section class="mindmap-section reveal-on-scroll">
+  <div class="section-heading">
+    <div><span>PETA MINDA INTERAKTIF</span><h2>Pembentukan Malaysia dalam Satu Pandangan</h2></div>
+    <p>Klik cabang untuk membuka penerangan ringkas.</p>
+  </div>
+  <div class="mindmap-shell">
+    <svg class="mindmap-lines" viewBox="0 0 1000 520" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M500 260 C390 260 355 100 240 100"/>
+      <path d="M500 260 C390 260 350 210 220 210"/>
+      <path d="M500 260 C390 270 350 330 220 330"/>
+      <path d="M500 260 C390 290 355 440 240 440"/>
+      <path d="M500 260 C610 260 650 100 770 100"/>
+      <path d="M500 260 C610 260 660 210 790 210"/>
+      <path d="M500 260 C610 270 660 330 790 330"/>
+      <path d="M500 260 C610 290 650 440 770 440"/>
+    </svg>
+    <button class="mind-node mind-center active" data-mind-title="Pembentukan Malaysia" data-mind-text="Satu proses bersejarah yang melibatkan cadangan, rundingan, tinjauan rakyat, perjanjian dan pemasyhuran."><i class="fa-solid fa-earth-asia"></i><strong>Pembentukan<br>Malaysia</strong></button>
+    <button class="mind-node mind-n1" data-mind-title="Idea" data-mind-text="Dicadangkan oleh Tunku Abdul Rahman pada 27 Mei 1961."><i class="fa-solid fa-lightbulb"></i><span>Idea</span></button>
+    <button class="mind-node mind-n2" data-mind-title="Sebab" data-mind-text="Keselamatan, ekonomi, keseimbangan penduduk dan mempercepat kemerdekaan."><i class="fa-solid fa-shield-halved"></i><span>Sebab</span></button>
+    <button class="mind-node mind-n3" data-mind-title="Langkah" data-mind-text="JPPM, Suruhanjaya Cobbold, Referendum Singapura, JAK dan Perjanjian Malaysia."><i class="fa-solid fa-route"></i><span>Langkah</span></button>
+    <button class="mind-node mind-n4" data-mind-title="Tarikh" data-mind-text="Malaysia dimasyhurkan pada 16 September 1963."><i class="fa-solid fa-calendar-days"></i><span>Tarikh</span></button>
+    <button class="mind-node mind-n5" data-mind-title="Tokoh" data-mind-text="Pemimpin Persekutuan Tanah Melayu, Sabah, Sarawak dan Singapura memainkan peranan penting."><i class="fa-solid fa-users"></i><span>Tokoh</span></button>
+    <button class="mind-node mind-n6" data-mind-title="Wilayah" data-mind-text="Persekutuan Tanah Melayu, Sabah, Sarawak dan Singapura membentuk Malaysia pada 1963."><i class="fa-solid fa-map"></i><span>Wilayah</span></button>
+    <button class="mind-node mind-n7" data-mind-title="Cabaran" data-mind-text="Konfrontasi Indonesia, tuntutan Filipina dan perbezaan pandangan."><i class="fa-solid fa-triangle-exclamation"></i><span>Cabaran</span></button>
+    <button class="mind-node mind-n8" data-mind-title="Nilai" data-mind-text="Kerjasama, muafakat, hormat, patriotisme dan kebijaksanaan."><i class="fa-solid fa-heart"></i><span>Nilai</span></button>
+  </div>
+  <div id="mindmap-detail" class="mindmap-detail"><div class="detail-icon"><i class="fa-solid fa-earth-asia"></i></div><div><strong id="mindmap-title">Pembentukan Malaysia</strong><p id="mindmap-text">Klik mana-mana cabang peta minda untuk melihat penerangan.</p></div></div>
+</section>
+
+
+<section class="lesson-resource-strip reveal-on-scroll">
+<div class="section-heading"><div><span>NOTA PEMBELAJARAN LENGKAP</span><h2>Baca, Fahami dan Kukuhkan</h2></div><p>Tiga bahan utama disediakan sebelum murid memulakan misi pelajaran.</p></div>
+<div class="lesson-resource-grid">
+<a href="https://heyzine.com/flip-book/a8141f049f.html" target="_blank" rel="noopener noreferrer" class="lesson-resource-card tilt-card"><i class="fa-solid fa-book-open-reader"></i><span>01</span><h3>Buku Digital</h3><p>Baca nota interaktif Tajuk 1.</p><b>Buka Buku <i class="fa-solid fa-arrow-up-right-from-square"></i></b></a>
+<a href="https://drive.google.com/file/d/11xAIjBOmeZiCKHEb6ZhPaJM0jzR1nG6L/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="lesson-resource-card tilt-card"><i class="fa-solid fa-file-powerpoint"></i><span>02</span><h3>Slaid Pembelajaran</h3><p>Fahami isi melalui persembahan visual.</p><b>Buka Slaid <i class="fa-solid fa-arrow-up-right-from-square"></i></b></a>
+<a href="https://drive.google.com/file/d/17KAwAb18ziiPTImD9ggh4NwKFeH2gKAF/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="lesson-resource-card tilt-card"><i class="fa-solid fa-pen-ruler"></i><span>03</span><h3>Buku Latihan</h3><p>Kukuhkan penguasaan melalui latihan.</p><b>Buka Latihan <i class="fa-solid fa-arrow-up-right-from-square"></i></b></a>
+</div>
+<a class="primary-button" href="bahan-pembelajaran.html">Lihat Semua Nota Pembelajaran <i class="fa-solid fa-arrow-right"></i></a>
+</section>
+
+</main>
+
+  <nav class="mobile-navigation" aria-label="Navigasi mudah alih">
+
+    <a href="../index.html" class="mobile-nav-item">
+      <i class="fa-solid fa-house"></i>
+      <span>Utama</span>
+    </a>
+
+    <a href="belajar.html" class="mobile-nav-item active">
+      <i class="fa-solid fa-book-open"></i>
+      <span>Belajar</span>
+    </a>
+
+    <a href="interaktif.html" class="mobile-nav-item">
+      <i class="fa-solid fa-gamepad"></i>
+      <span>Interaktif</span>
+    </a>
+
+    <a href="kemajuan.html" class="mobile-nav-item">
+      <i class="fa-solid fa-chart-line"></i>
+      <span>Kemajuan</span>
+    </a>
+
+    <a href="guru.html" class="mobile-nav-item">
+      <i class="fa-solid fa-chalkboard-user"></i>
+      <span>Guru</span>
+    </a>
+
+  </nav>
+
+  <script src="../app.js"></script>
+
+</body>
+</html>

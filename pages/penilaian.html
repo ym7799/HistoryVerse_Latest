@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="Penilaian Murid dan Refleksi HistoryVerse">
+<title>Penilaian Murid | HistoryVerse</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="page-loader" id="page-loader"><div class="loader-orbit"><i class="fa-solid fa-earth-asia"></i></div><span>Memuatkan HistoryVerse...</span></div>
+<canvas id="history-particles" aria-hidden="true"></canvas>
+<div class="cursor-glow" id="cursor-glow"></div>
+<div class="student-sparkles" aria-hidden="true"><span>✦</span><span>✧</span><span>★</span><span>✦</span><span>✧</span></div>
+
+<aside class="sidebar">
+<a href="../index.html" class="brand">
+<div class="brand-icon"><img src="../assets/branding/historyverse-logo.png" alt="Logo HistoryVerse"></div>
+<div class="brand-text"><strong>HistoryVerse</strong><span>Transformasi Pendidikan MADANI</span></div>
+</a>
+<nav class="desktop-menu" aria-label="Navigasi utama"><a href="../index.html" class="menu-item"><i class="fa-solid fa-house"></i><span>Utama</span></a>
+<a href="../pages/belajar.html" class="menu-item"><i class="fa-solid fa-book-open"></i><span>Belajar</span></a>
+<a href="../pages/bahan-pembelajaran.html" class="menu-item"><i class="fa-solid fa-folder-open"></i><span>Nota Pembelajaran</span></a>
+<a href="../pages/peta-minda.html" class="menu-item"><i class="fa-solid fa-diagram-project"></i><span>Peta Minda</span></a>
+<a href="../pages/garis-masa.html" class="menu-item"><i class="fa-solid fa-timeline"></i><span>Garis Masa</span></a>
+<a href="../pages/lagu-pembelajaran.html" class="menu-item"><i class="fa-solid fa-music"></i><span>Lagu Pembelajaran</span></a>
+<a href="../pages/komik-pembelajaran.html" class="menu-item"><i class="fa-solid fa-book-open"></i><span>Komik Pembelajaran</span></a>
+<a href="../pages/peta-interaktif.html" class="menu-item"><i class="fa-solid fa-map-location-dot"></i><span>Peta Interaktif</span></a>
+<a href="../pages/permainan-gamifikasi.html" class="menu-item"><i class="fa-solid fa-gamepad"></i><span>Permainan Gamifikasi</span></a>
+<a href="../pages/muzium.html" class="menu-item"><i class="fa-solid fa-landmark-dome"></i><span>Muzium Digital</span></a>
+<a href="../pages/historyverse-ai.html" class="menu-item"><i class="fa-solid fa-robot"></i><span>HistoryVerse AI</span></a>
+<a href="../pages/penilaian.html" class="menu-item active"><i class="fa-solid fa-clipboard-check"></i><span>Penilaian</span></a>
+<a href="../pages/refleksi.html" class="menu-item"><i class="fa-solid fa-pen-to-square"></i><span>Refleksi</span></a>
+<a href="../pages/kemajuan.html" class="menu-item"><i class="fa-solid fa-chart-line"></i><span>Kemajuan</span></a>
+<a href="../pages/inovasi.html" class="menu-item"><i class="fa-solid fa-flask-vial"></i><span>Inovasi MADANI</span></a>
+<a href="../pages/guru.html" class="menu-item"><i class="fa-solid fa-chalkboard-user"></i><span>Ruang Guru</span></a></nav>
+<div class="sidebar-footer"><i class="fa-solid fa-star"></i><div><strong>Belajar Sambil Teroka</strong><span>Pilih pengalaman pembelajaran anda.</span></div></div>
+</aside>
+
+<main class="main-content">
+<header class="topbar">
+<button type="button" class="mobile-menu-button" id="mobile-menu-button" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+<div><p>Sejarah Tahun 6 • Tajuk 1</p><h1>Penilaian dan Refleksi</h1></div>
+<div class="topbar-actions"><div class="student-profile"><div class="profile-icon"><img src="../assets/branding/h-verso.png" alt="Avatar H-Verso"></div><div><strong><span data-live-xp>0</span> XP</strong><span>Sejarawan Muda</span></div></div></div>
+</header>
+
+<section class="assessment-finale-hero reveal-on-scroll">
+<div class="finale-copy">
+<span class="hero-label"><i class="fa-solid fa-trophy"></i> PENAMAT MISI PEMBELAJARAN</span>
+<h2>Lengkapkan Penilaian dan Refleksi Anda</h2>
+<p>Selepas meneroka nota, peta minda, garis masa, peta interaktif, muzium dan permainan, tiba masanya untuk menguji kefahaman serta merekod pengalaman pembelajaran.</p>
+<div class="finale-progress">
+<div class="finale-progress-label"><span>Perjalanan Pembelajaran</span><strong>100%</strong></div>
+<div class="finale-progress-track"><span></span></div>
+</div>
+</div>
+<div class="finale-badge">
+<div class="badge-glow"></div>
+<i class="fa-solid fa-award"></i>
+<strong>100%</strong>
+<span>READY TO COMPLETE</span>
+</div>
+</section>
+
+<section class="assessment-dual-grid">
+<article class="assessment-final-card form-card reveal-on-scroll">
+<div class="final-card-top">
+<div class="final-card-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+<span class="final-card-label">LANGKAH 01</span>
+</div>
+<h2>Penilaian Murid</h2>
+<p>Jawab Google Form untuk menguji kefahaman anda tentang Pembentukan Malaysia.</p>
+<ul class="final-check-list">
+<li><i class="fa-solid fa-circle-check"></i> Menguji kefahaman fakta dan konsep</li>
+<li><i class="fa-solid fa-circle-check"></i> Merekod pencapaian murid</li>
+<li><i class="fa-solid fa-circle-check"></i> Membantu guru membuat penilaian</li>
+<li><i class="fa-solid fa-circle-check"></i> Memberi peluang menyemak semula jawapan</li>
+</ul>
+<a href="https://forms.gle/fbdX5q1wCE1bi2Sh7" target="_blank" rel="noopener noreferrer" class="final-action-button form-action magnetic-link">
+<i class="fa-solid fa-rocket"></i> Jawab Google Form
+</a>
+<button type="button" class="completion-button" id="assessment-complete-button">
+<i class="fa-solid fa-check"></i> Saya Telah Menjawab Penilaian
+</button>
+</article>
+
+<article class="assessment-final-card reflection-card-v6 reveal-on-scroll">
+<div class="final-card-top">
+<div class="final-card-icon reflection-icon"><i class="fa-solid fa-lightbulb"></i></div>
+<span class="final-card-label">LANGKAH 02</span>
+</div>
+<h2>Refleksi Pembelajaran</h2>
+<p>Kongsikan pengalaman, iktibar dan cadangan anda melalui Padlet Refleksi HistoryVerse.</p>
+<div class="reflection-note-stack">
+<span class="note-yellow">Apa yang saya pelajari?</span>
+<span class="note-blue">Perkara yang paling menarik?</span>
+<span class="note-purple">Apakah nilai yang diperoleh?</span>
+<span class="note-green">Cadangan penambahbaikan.</span>
+</div>
+<a href="https://padlet.com/siiyewming9797/refleksi-historyverse-7t5hnodyx5ylwhc0" target="_blank" rel="noopener noreferrer" class="final-action-button reflection-action magnetic-link">
+<i class="fa-solid fa-sparkles"></i> Buka Padlet Refleksi
+</a>
+</article>
+</section>
+
+<section class="assessment-process-v6 reveal-on-scroll">
+<div class="section-heading">
+<div><span>ALIRAN PENAMAT</span><h2>Empat Langkah Menyelesaikan Misi</h2></div>
+<p>Pastikan anda melengkapkan semua langkah sebelum tamat.</p>
+</div>
+<div class="finale-steps">
+<article><span>1</span><i class="fa-solid fa-book-open"></i><h3>Ulang Kaji</h3><p>Semak nota dan peta minda.</p></article>
+<article><span>2</span><i class="fa-solid fa-pen-to-square"></i><h3>Jawab</h3><p>Lengkapkan Google Form.</p></article>
+<article><span>3</span><i class="fa-solid fa-comments"></i><h3>Refleksi</h3><p>Kongsi pengalaman di Padlet.</p></article>
+<article><span>4</span><i class="fa-solid fa-certificate"></i><h3>Tamat</h3><p>Raikan pencapaian anda.</p></article>
+</div>
+</section>
+
+<section class="certificate-preview-v6 reveal-on-scroll" id="certificate-preview">
+<div class="certificate-border">
+<div class="certificate-corner c1"></div><div class="certificate-corner c2"></div><div class="certificate-corner c3"></div><div class="certificate-corner c4"></div>
+<div class="certificate-seal"><i class="fa-solid fa-earth-asia"></i></div>
+<span class="certificate-kicker">HISTORYVERSE DIGITAL LEARNING</span>
+<h2>Sijil Sejarawan Muda</h2>
+<p>Dengan ini diperakui bahawa murid telah melengkapkan pembelajaran</p>
+<strong>Pembentukan Malaysia</strong>
+<small>Sejarah Tahun 6 • Tajuk 1</small>
+<div class="certificate-footer"><span>Pengetahuan</span><span>Kemahiran</span><span>Nilai MADANI</span></div>
+</div>
+</section>
+
+<div class="completion-modal-v6" id="completion-modal-v6" aria-hidden="true">
+<div class="completion-modal-card">
+<div class="completion-modal-icon"><i class="fa-solid fa-trophy"></i></div>
+<h2>Tahniah, Sejarawan Muda!</h2>
+<p>Anda telah melengkapkan penilaian. Jangan lupa menghantar refleksi melalui Padlet.</p>
+<button type="button" id="close-completion-modal" class="primary-button">Teruskan <i class="fa-solid fa-arrow-right"></i></button>
+</div>
+</div>
+
+</main>
+<script src="../app.js"></script>
+</body>
+</html>
